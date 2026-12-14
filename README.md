@@ -4,7 +4,7 @@ Günlük harcamaları eklemek, listelemek, güncellemek ve silmek için gelişti
 Web Geliştirme – JavaScript eğitimi proje ödevi olarak **React** ile hazırlandı.
 Veriler tarayıcının **LocalStorage** alanında saklanır, sayfa yenilense de kaybolmaz.
 
-🔗 **Canlı demo:** (Netlify linki buraya eklenecek)
+🔗 **Canlı demo:** https://harcama-takip-melisa.netlify.app
 
 ![Ana sayfa](screenshots/ana-sayfa.png)
 
